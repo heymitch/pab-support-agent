@@ -1,0 +1,14 @@
+# Secrets and local state — never commit
+.env
+*.env
+leak-ledger.jsonl
+.pab-support-agent/
+
+# The filled-in, per-install copies (templates/examples are tracked, these are not)
+skill/support-desk/support-config.md
+skill/support-desk/support-playbook.md
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
